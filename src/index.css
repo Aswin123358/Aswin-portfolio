@@ -1,0 +1,327 @@
+@import "tailwindcss";
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #050505;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff66;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #39ff14;
+}
+
+/* =========================
+   SELECTION
+========================= */
+
+::selection {
+  background: #00ff66;
+  color: black;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a {
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* =========================
+   OMNITRIX GLOW
+========================= */
+
+.omnitrix-glow {
+  box-shadow:
+    0 0 10px #00ff66,
+    0 0 20px #00ff66,
+    0 0 40px #00ff66,
+    0 0 80px #00ff66;
+}
+
+/* =========================
+   HERO ANIMATION
+========================= */
+
+@keyframes heroFloat {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.hero-float {
+  animation: heroFloat 4s ease-in-out infinite;
+}
+
+/* =========================
+   OMNITRIX ROTATION
+========================= */
+
+@keyframes rotateOmnitrix {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.omnitrix-rotate {
+  animation: rotateOmnitrix 10s linear infinite;
+}
+
+/* =========================
+   GLOW PULSE
+========================= */
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 10px #00ff66;
+  }
+
+  50% {
+    box-shadow:
+      0 0 25px #00ff66,
+      0 0 60px #00ff66;
+  }
+
+  100% {
+    box-shadow: 0 0 10px #00ff66;
+  }
+}
+
+.glow-pulse {
+  animation: glowPulse 2s infinite;
+}
+
+/* =========================
+   PROJECT CARD EFFECT
+========================= */
+
+.project-card {
+  transition: all 0.4s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 0 15px #00ff66,
+    0 0 35px rgba(0, 255, 102, 0.5);
+}
+
+/* =========================
+   HEXAGON BACKGROUND
+========================= */
+
+.hex-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -10;
+  opacity: 0.08;
+
+  background-image:
+    linear-gradient(
+      30deg,
+      #00ff66 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #00ff66 87.5%,
+      #00ff66
+    ),
+    linear-gradient(
+      150deg,
+      #00ff66 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #00ff66 87.5%,
+      #00ff66
+    ),
+    linear-gradient(
+      90deg,
+      #00ff66 2%,
+      transparent 2.5%,
+      transparent 97%,
+      #00ff66 97.5%,
+      #00ff66
+    );
+
+  background-size: 80px 140px;
+}
+
+/* =========================
+   FADE ANIMATION
+========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 1s ease forwards;
+}
+
+/* =========================
+   BUTTON EFFECT
+========================= */
+
+.omnitrix-btn {
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.omnitrix-btn:hover {
+  transform: scale(1.05);
+}
+
+.omnitrix-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 100%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.4),
+    transparent
+  );
+
+  transition: 0.8s;
+}
+
+.omnitrix-btn:hover::before {
+  left: 120%;
+}
+
+/* =========================
+   TIMELINE EFFECT
+========================= */
+
+.timeline-dot {
+  width: 18px;
+  height: 18px;
+  background: #00ff66;
+  border-radius: 50%;
+  box-shadow: 0 0 20px #00ff66;
+}
+
+/* =========================
+   CONTACT CARD
+========================= */
+
+.contact-card:hover {
+  transform: scale(1.03);
+  transition: 0.4s ease;
+  box-shadow: 0 0 25px rgba(0, 255, 102, 0.4);
+}
+
+/* =========================
+   FOOTER GLOW
+========================= */
+
+.footer-glow {
+  border-top: 1px solid #00ff66;
+  box-shadow: 0 -5px 20px rgba(0, 255, 102, 0.15);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem !important;
+  }
+
+  h2 {
+    font-size: 2rem !important;
+  }
+
+  section {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}
+
+img[alt="Omnitrix"]{
+  filter:
+  
+   
+    drop-shadow(0 0 50px #00ff66);
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 4s linear infinite;
+}
+
+.hex-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(#00ff66 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.1;
+}
