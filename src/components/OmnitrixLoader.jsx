@@ -33,7 +33,7 @@ export default function OmnitrixLoader({ onFinish }) {
       <div className="relative">
 
         <img
-          src="/omnitrix.png"
+          src="./public/omnitrix.png"
           alt="Omnitrix"
           className="w-48 h-48 animate-spin-slow"
         />
