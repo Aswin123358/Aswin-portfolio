@@ -92,7 +92,7 @@ export default function App() {
           className="text-center"
         >
           <img
-            src="./public/omnitrix.png"
+            src="/omnitrix.png"
             alt="Omnitrix"
             className="w-56 h-56 mx-auto hero-float omnitrix-rotate"
           />
